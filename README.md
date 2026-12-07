@@ -102,13 +102,13 @@ AI Engineer at **Garena (Sea)**, working on agentic AI and AI infrastructure. Pr
 
 ## Open Source Contributions
 
-- [**openclaw**](https://github.com/openclaw/openclaw) `395.7k★` — cross-platform AI agent runtime, any OS, any platform.
-- [**vllm**](https://github.com/vllm-project/vllm) `98.3k★` — high-throughput, memory-efficient inference and serving engine for LLMs.
-- [**codegraph**](https://github.com/colbymchenry/codegraph) `79.6k★` — pre-indexed code knowledge graph for coding agents, 100% local.
+- [**openclaw**](https://github.com/openclaw/openclaw) `395.8k★` — cross-platform AI agent runtime, any OS, any platform.
+- [**vllm**](https://github.com/vllm-project/vllm) `98.4k★` — high-throughput, memory-efficient inference and serving engine for LLMs.
+- [**codegraph**](https://github.com/colbymchenry/codegraph) `79.7k★` — pre-indexed code knowledge graph for coding agents, 100% local.
 - [**claude-context**](https://github.com/zilliztech/claude-context) `12.8k★` — code search MCP; a whole codebase as agent context.
 - [**opensre**](https://github.com/Tracer-Cloud/opensre) `18.3k★` — AI SRE agents with 60+ integrations.
 - [**open-codesign**](https://github.com/OpenCoworkAI/open-codesign) `8.3k★` — open-source Claude Design alternative. BYOK, local-first.
-- [**semantic-router**](https://github.com/vllm-project/semantic-router) `6.6k★` — programmable Mixture-of-Models router for heterogeneous LLM inference.
+- [**semantic-router**](https://github.com/vllm-project/semantic-router) `6.7k★` — programmable Mixture-of-Models router for heterogeneous LLM inference.
 - [**optillm**](https://github.com/algorithmicsuperintelligence/optillm) `4.3k★` — optimizing inference proxy: MoA, CoT, MCTS.
 - [**investing-algorithm-framework**](https://github.com/coding-kitties/investing-algorithm-framework) `2.3k★` — backtesting and deployment for trading strategies.
 - [**vllm-metal**](https://github.com/vllm-project/vllm-metal) `2.1k★` — community hardware plugin for vLLM on Apple Silicon.
