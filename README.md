@@ -102,7 +102,7 @@ AI Engineer at **Garena (Sea)**, working on agentic AI and AI infrastructure. Pr
 
 ## Open Source Contributions
 
-- [**openclaw**](https://github.com/openclaw/openclaw) `396k★` — cross-platform AI agent runtime, any OS, any platform.
+- [**openclaw**](https://github.com/openclaw/openclaw) `396.1k★` — cross-platform AI agent runtime, any OS, any platform.
 - [**vllm**](https://github.com/vllm-project/vllm) `98.7k★` — high-throughput, memory-efficient inference and serving engine for LLMs.
 - [**codegraph**](https://github.com/colbymchenry/codegraph) `80.1k★` — pre-indexed code knowledge graph for coding agents, 100% local.
 - [**claude-context**](https://github.com/zilliztech/claude-context) `12.8k★` — code search MCP; a whole codebase as agent context.
